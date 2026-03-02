@@ -1,14 +1,36 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lotto Number Generator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+<body class="theme-zen">
+    <canvas id="starry-sky"></canvas>
+
+    <div class="theme-switcher">
+        <button class="theme-button" data-theme="zen">🧘</button>
+        <button class="theme-button" data-theme="beach">🏖️</button>
+        <button class="theme-button" data-theme="forest">🌲</button>
+        <button class="theme-button" data-theme="space">🚀</button>
+    </div>
+
+    <div class="container">
+        <h1>Lotto Number Generator</h1>
+        <div class="numbers">
+            <span class="number"></span>
+            <span class="number"></span>
+            <span class="number"></span>
+            <span class="number"></span>
+            <span class="number"></span>
+            <span class="number"></span>
+        </div>
+        <button id="generate">Generate Numbers</button>
+    </div>
+
+    <audio id="moktak-sound" src="assets/moktak.wav" preload="auto" playsinline></audio>
+
+    <script src="main.js"></script>
 </body>
 </html>
